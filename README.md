@@ -1,12 +1,11 @@
-# Hi, I'm [Full Name] 👋
+# Hi, I'm [Sarmatha M] 👋
 
-[Aspiring Data Analyst / AI Engineer / SQL Developer / Software Engineer] building practical projects in
-Excel, SQL, Python, Power BI, Machine Learning and Generative AI.
+Aspiring **Data Scientist | Data Analyst** building practical projects using Excel, SQL, Python, Power BI, Machine Learning, and Generative AI.
 
-[Degree, Branch] — [College], [Year]
-Currently: Internship in Generative AI Engineering & Analytics
- Learning: [this month's module]
-Reach me: [email] · [LinkedIn URL]
+**B.E. Computer Science and Engineering** — Vivekanandha College of Technology for Women, 2023–2027  
+**Currently:** Data Analytics with AI & ML Internship  
+**Learning:** SQL and Data Analytics  
+**Reach me:** [sarmathamahi@gmail.com] · [https://www.linkedin.com/in/sarmatha-m/]
 
 ## Projects
 | Project | Tools | What it shows |
